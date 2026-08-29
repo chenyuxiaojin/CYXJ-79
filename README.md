@@ -21,8 +21,8 @@ Skill 就是一个带 `SKILL.md` 的文件夹,放进 Claude Code 的 skills 目�
 ### 方式一:git clone(推荐)
 
 ```bash
-git clone https://github.com/chenyuxiaojin/CYXJ.git
-cp -R CYXJ/盲区扫描 CYXJ/测验验收 ~/.claude/skills/
+git clone https://github.com/chenyuxiaojin/CYXJ-79.git
+cp -R CYXJ-79/盲区扫描 CYXJ-79/测验验收 ~/.claude/skills/
 ```
 
 ### 方式二:手动下载
