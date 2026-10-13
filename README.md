@@ -1,3 +1,7 @@
+> **⚠️ 本仓库已归档（2026-10-13）。** 两个 skill 已搬到幕后仓库统一维护：
+> **https://github.com/chenyuxiaojin/cyxj-videos/tree/main/2026-07-09-find-your-unknowns**
+> 这里的内容保持可读、可 clone，但不再更新；要最新版请去新地址。
+
 # CYXJ · 找到你的未知
 
 配套视频《找到你的未知》里提到的**两个 Claude Code Skill**,免费拿去用。
